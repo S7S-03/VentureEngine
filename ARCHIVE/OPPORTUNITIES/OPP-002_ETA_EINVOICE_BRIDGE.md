@@ -1,9 +1,15 @@
-# Opportunity Intake Brief: OPP-02
+# Opportunity Archive Dossier: OPP-002
 
-**Candidate Name:** Micro-Business ETA E-Invoice / E-Receipt Bridge Utility  
-**Status:** `INBOX` (Intake Screening Complete)  
-**Sector:** Legal & Tax Compliance in Egypt  
-**Date:** 2026-11-04  
+**Candidate Name:** Micro-Business ETA E-Invoice / E-Receipt Bridge Utility
+**Canonical ID:** OPP-002
+**Legacy ID:** OPP-02
+**Status:** ARCHIVED
+**Archive Reason:** Founder-directed archival decision.
+**Reactivation Rule:** An archived opportunity cannot be reconsidered or reintroduced without explicit written founder authorization. Such authorization should identify the materially new evidence or changed market conditions justifying reconsideration.
+**Sector:** Legal & Tax Compliance in Egypt
+**Original Intake Date:** 2026-11-04
+**Original Intake Path:** `01_INBOX/OPP_02_ETA_EINVOICE_BRIDGE.md`
+**Source Report:** `01_INBOX/DISCOVERY_RUN_001.md`
 
 ---
 

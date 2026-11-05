@@ -1,9 +1,15 @@
-# Opportunity Intake Brief: OPP-04
+# Opportunity Archive Dossier: OPP-004
 
-**Candidate Name:** Interior Fit-Out & Finishing Dynamic BOQ Quotation Tool  
-**Status:** `INBOX` (Intake Screening Complete)  
-**Sector:** Residential Construction & Interior Decor in Egypt  
-**Date:** 2026-11-04  
+**Candidate Name:** Interior Fit-Out & Finishing Dynamic BOQ Quotation Tool
+**Canonical ID:** OPP-004
+**Legacy ID:** OPP-04
+**Status:** ARCHIVED
+**Archive Reason:** Founder-directed archival decision.
+**Reactivation Rule:** An archived opportunity cannot be reconsidered or reintroduced without explicit written founder authorization. Such authorization should identify the materially new evidence or changed market conditions justifying reconsideration.
+**Sector:** Residential Construction & Interior Decor in Egypt
+**Original Intake Date:** 2026-11-04
+**Original Intake Path:** `01_INBOX/OPP_04_INTERIOR_FINISHING_BOQ.md`
+**Source Report:** `01_INBOX/DISCOVERY_RUN_001.md`
 
 ---
 

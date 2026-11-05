@@ -1,0 +1,47 @@
+﻿# Secrets and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+secrets/
+credentials/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Node.js
+node_modules/
+
+# Generated files
+dist/
+build/
+coverage/
+.cache/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+*.swp
+*~
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Private customer data - never push identifiable records to GitHub
+03_VALIDATION/RAW_CUSTOMER_DATA/
+03_VALIDATION/IDENTIFIABLE_DATA/
+
+# Operating system
+.DS_Store
+Thumbs.db
+desktop.ini
